@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Echeverría.Machorro y Asociados | Abogados en Oaxaca</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:'Montserrat', sans-serif;
+background:#0b1a2e;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+background:rgba(11,26,46,0.95);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+z-index:1000;
+}
+
+.logo{
+font-family:'Playfair Display', serif;
+font-size:24px;
+color:#d4af37;
+letter-spacing:1px;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-size:14px;
+letter-spacing:1px;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=80') center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+}
+
+.hero h1{
+font-family:'Playfair Display', serif;
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn-gold{
+background:#d4af37;
+color:#0b1a2e;
+padding:14px 30px;
+font-weight:bold;
+text-decoration:none;
+border-radius:2px;
+}
+
+.section{
+padding:100px 60px;
+}
+
+.section h2{
+font-family:'Playfair Display', serif;
+text-align:center;
+color:#d4af37;
+margin-bottom:50px;
+font-size:36px;
+}
+
+.practice-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#142844;
+padding:40px;
+text-align:center;
+border:1px solid #d4af37;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#d4af37;
+}
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.team-grid img{
+width:100%;
+border-radius:4px;
+}
+
+.team-name{
+margin-top:15px;
+font-weight:bold;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+input, textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+background:#142844;
+border:none;
+color:white;
+}
+
+button{
+background:#d4af37;
+border:none;
+padding:12px 20px;
+font-weight:bold;
+cursor:pointer;
+}
+
+footer{
+background:#08111f;
+padding:30px;
+text-align:center;
+margin-top:60px;
+}
+
+iframe{
+width:100%;
+height:300px;
+border:none;
+}
+
+@media(max-width:900px){
+.contact-container{
+grid-template-columns:1fr;
+}
+.hero h1{
+font-size:35px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Echeverría.Machorro y Asociados</div>
+<nav>
+<a href="#areas">Práctica</a>
+<a href="#equipo">Equipo</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Estrategia. Defensa. Resultados.</h1>
+<p>Litigio estratégico y defensa patrimonial de alto nivel en Oaxaca</p>
+<a href="#contacto" class="btn-gold">Agendar Consulta</a>
+</section>
+
+<section id="areas" class="section">
+<h2>Áreas de Práctica</h2>
+
+<div class="practice-grid">
+
+<div class="card">
+<h3>Litigio Civil & Mercantil</h3>
+<p>Conflictos contractuales, propiedad y controversias empresariales.</p>
+</div>
+
+<div class="card">
+<h3>Amparo & Constitucional</h3>
+<p>Defensa contra actos arbitrarios de autoridad.</p>
+</div>
+
+<div class="card">
+<h3>Recuperación de Activos</h3>
+<p>Protección y recuperación patrimonial estratégica.</p>
+</div>
+
+</div>
+</section>
+
+<section id="equipo" class="section">
+<h2>Nuestro Equipo</h2>
+
+<div class="team-grid">
+
+<div>
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=800&q=80">
+<div class="team-name">Lic. Roger Echeverría</div>
+Socio Fundador
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1603415526960-f7e0328f7f6b?auto=format&fit=crop&w=800&q=80">
+<div class="team-name">Lic. Machorro</div>
+Socia
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1600488999900-9d7c45c1e7d6?auto=format&fit=crop&w=800&q=80">
+<div class="team-name">Asociado Senior</div>
+Socio
+</div>
+
+</div>
+</section>
+
+<section id="contacto" class="section">
+<h2>Agende una Consulta</h2>
+
+<div class="contact-container">
+
+<div>
+<form>
+<input type="text" placeholder="Nombre">
+<input type="email" placeholder="Email">
+<textarea placeholder="Mensaje"></textarea>
+<button>Enviar</button>
+</form>
+</div>
+
+<div>
+<h3>Nuestra Oficina en Oaxaca</h3>
+<iframe src="https://maps.google.com/maps?q=Oaxaca%20Mexico&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Echeverría.Machorro y Asociados | Abogados en Oaxaca
+</footer>
+
+</body>
+</html>
